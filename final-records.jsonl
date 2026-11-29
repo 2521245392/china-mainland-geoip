@@ -8358,7 +8358,6 @@
 {"cidr": "2406:840:560::/43", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "2406:840:580::/41", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "2406:840:600::/41", "record": {"country": {"iso_code": "CN"}}}
-{"cidr": "2406:840:681::/48", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "2406:840:682::/47", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "2406:840:684::/46", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "2406:840:688::/45", "record": {"country": {"iso_code": "CN"}}}
@@ -8673,13 +8672,7 @@
 {"cidr": "2406:840:f600::/42", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "2406:840:f640::/43", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "2406:840:f670::/44", "record": {"country": {"iso_code": "CN"}}}
-{"cidr": "2406:840:f680::/47", "record": {"country": {"iso_code": "CN"}}}
-{"cidr": "2406:840:f682::/48", "record": {"country": {"iso_code": "CN"}}}
-{"cidr": "2406:840:f684::/46", "record": {"country": {"iso_code": "CN"}}}
-{"cidr": "2406:840:f688::/45", "record": {"country": {"iso_code": "CN"}}}
-{"cidr": "2406:840:f690::/44", "record": {"country": {"iso_code": "CN"}}}
-{"cidr": "2406:840:f6a0::/43", "record": {"country": {"iso_code": "CN"}}}
-{"cidr": "2406:840:f6c0::/42", "record": {"country": {"iso_code": "CN"}}}
+{"cidr": "2406:840:f680::/41", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "2406:840:f800::/42", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "2406:840:f850::/44", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "2406:840:f864::/46", "record": {"country": {"iso_code": "CN"}}}
