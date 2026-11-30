@@ -1,6 +1,6 @@
 {
   "formula": "(ip2region ISO=CN intersect china-operator-ip china) minus ip2region CN Hong Kong/Macao/Taiwan provinces; union unchanged original PRIVATE records",
-  "created_at_utc": "2026-11-29T18:50:40.565768+00:00",
+  "created_at_utc": "2026-11-30T23:37:05.801086+00:00",
   "source_commits": {
     "ip2region": "f1781b7f9b7a17c96246433d83804404f0a22120",
     "operator": "af583ecc626d2e5c3e763247677320314e8717ff"
