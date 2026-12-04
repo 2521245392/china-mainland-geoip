@@ -28,35 +28,35 @@
     "operator": {
       "repository": "https://github.com/gaoyifan/china-operator-ip.git",
       "requested_ref": "ip-lists",
-      "commit": "b67c53bcbd7baf5677aadebe917501afa22e0ff1",
-      "commit_time": "2026-12-03T01:11:58Z",
+      "commit": "8edc5ebca9343574bcd754c3ada2ee0ecfd72f0b",
+      "commit_time": "2026-12-04T03:41:24Z",
       "files": {
         "china.txt": {
-          "sha256": "6c6455d12d8aa7e36cfb123a55bfdaa5dbd8e165a01f74b748ae9288a66a72f7",
-          "bytes": 64300
+          "sha256": "f6c24b7206223de117a8e80aba9d25e4c7185560b7d6286eaf23c3498ed1dfde",
+          "bytes": 64453
         },
         "china6.txt": {
-          "sha256": "e70068334e0610262871c5d18f1d14cc565115282c2fda4b1d00824e7a3a98cd",
-          "bytes": 22762
+          "sha256": "1340e8507e305c26b42e9132cc291600baf85d1fc22b249a622473648e3c8450",
+          "bytes": 22727
         },
         "chinanet.txt": {
-          "sha256": "80cce3584eb60cd3af078a45914da59701c1fd59d8e212b1af4642975e076343",
-          "bytes": 43989
+          "sha256": "7ca228304116ef032f455654de96b90f7f4f1f8fd3b353f2ad2159af5998ae6b",
+          "bytes": 44115
         },
         "chinanet6.txt": {
           "sha256": "6ce897e5b9fae57e5ec207284a46ade8d3c6d0adfc837511b998daa6e5825fcb",
           "bytes": 7426
         },
         "cmcc.txt": {
-          "sha256": "3a09b878194611397d3a2095f4c6441188962c88677840a8fc7d7687c594ea79",
-          "bytes": 16765
+          "sha256": "49573bf4c5acfc98e7acac91a010a85dfbfef4dfa80ff145016bcf45c04826a9",
+          "bytes": 16782
         },
         "cmcc6.txt": {
           "sha256": "f15f8e94f35c18d402b7cadd28667a2442533baa433a8032f4441b44844d765c",
           "bytes": 2831
         },
         "unicom.txt": {
-          "sha256": "207ec2370b0814611a5be98db03d540c3d3a6f48a7a09f04c8567aa3e0e6a466",
+          "sha256": "fe877aeb077683aac9644ffb7742dbeecb918a822ceb37c4b61a1d3f0c8eb86d",
           "bytes": 27860
         },
         "unicom6.txt": {
