@@ -1920,10 +1920,6 @@
 {"cidr": "117.132.0.0/15", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "117.134.0.0/17", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "117.134.128.0/18", "record": {"country": {"iso_code": "CN"}}}
-{"cidr": "117.134.198.0/23", "record": {"country": {"iso_code": "CN"}}}
-{"cidr": "117.134.203.0/24", "record": {"country": {"iso_code": "CN"}}}
-{"cidr": "117.134.204.0/23", "record": {"country": {"iso_code": "CN"}}}
-{"cidr": "117.134.208.0/23", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "117.134.212.0/23", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "117.134.218.0/23", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "117.134.222.0/23", "record": {"country": {"iso_code": "CN"}}}

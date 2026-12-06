@@ -28,12 +28,12 @@
     "operator": {
       "repository": "https://github.com/gaoyifan/china-operator-ip.git",
       "requested_ref": "ip-lists",
-      "commit": "6814ee872bf9a2ef2a84ce4065595e5a60d65dcf",
-      "commit_time": "2026-12-05T11:18:11Z",
+      "commit": "183634334ee83b49c1628482e368447064497801",
+      "commit_time": "2026-12-06T11:00:55Z",
       "files": {
         "china.txt": {
-          "sha256": "f874a5dc5a0197802053bd563c08dde8bafacb95f206731ace5c55a45cc5f80d",
-          "bytes": 64574
+          "sha256": "6aa839f44925777d06a637342c6680688d09080665a6be8aad24924abfb523ee",
+          "bytes": 64506
         },
         "china6.txt": {
           "sha256": "30d205aea881630b1b96f6ff982c2f49c7c9218b07348702d7bda678eecd6b87",
@@ -48,16 +48,16 @@
           "bytes": 7426
         },
         "cmcc.txt": {
-          "sha256": "d5c9a83e3ba59b80ada3c544863892dabcd9b7e0015b2f8b04aaf605ab658184",
-          "bytes": 15672
+          "sha256": "3e3ba6e6a093c5a9593c2d89077c41a7d78e20be2ebffa15b0183aaf77dc0a4c",
+          "bytes": 15636
         },
         "cmcc6.txt": {
           "sha256": "f15f8e94f35c18d402b7cadd28667a2442533baa433a8032f4441b44844d765c",
           "bytes": 2831
         },
         "unicom.txt": {
-          "sha256": "309c715ed766454203cead019140923ca4149c61335e349daabc795cbef28288",
-          "bytes": 28967
+          "sha256": "15faa2e3b2bc1b625c7d7c8401ce7e01bea935c09015e81812d89f68828248df",
+          "bytes": 28935
         },
         "unicom6.txt": {
           "sha256": "0daa6c56974bfbb21c2f6ba5d501db7feaedf05a0d322d291ef3ceb9fab624c0",
