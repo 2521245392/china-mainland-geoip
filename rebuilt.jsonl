@@ -260,7 +260,8 @@
 {"cidr":"43.231.32.0/22","record":{"country":{"iso_code":"CN"}}}
 {"cidr":"43.231.41.0/24","record":{"country":{"iso_code":"CN"}}}
 {"cidr":"43.231.46.0/23","record":{"country":{"iso_code":"CN"}}}
-{"cidr":"43.231.96.0/22","record":{"country":{"iso_code":"CN"}}}
+{"cidr":"43.231.96.0/24","record":{"country":{"iso_code":"CN"}}}
+{"cidr":"43.231.99.0/24","record":{"country":{"iso_code":"CN"}}}
 {"cidr":"43.231.103.0/24","record":{"country":{"iso_code":"CN"}}}
 {"cidr":"43.231.144.0/20","record":{"country":{"iso_code":"CN"}}}
 {"cidr":"43.231.160.0/21","record":{"country":{"iso_code":"CN"}}}
@@ -1437,7 +1438,6 @@
 {"cidr":"110.40.128.0/17","record":{"country":{"iso_code":"CN"}}}
 {"cidr":"110.41.0.0/16","record":{"country":{"iso_code":"CN"}}}
 {"cidr":"110.42.0.0/20","record":{"country":{"iso_code":"CN"}}}
-{"cidr":"110.42.16.0/24","record":{"country":{"iso_code":"CN"}}}
 {"cidr":"110.42.18.0/23","record":{"country":{"iso_code":"CN"}}}
 {"cidr":"110.42.20.0/22","record":{"country":{"iso_code":"CN"}}}
 {"cidr":"110.42.24.0/21","record":{"country":{"iso_code":"CN"}}}
@@ -4108,8 +4108,7 @@
 {"cidr":"218.241.16.0/21","record":{"country":{"iso_code":"CN"}}}
 {"cidr":"218.241.24.0/22","record":{"country":{"iso_code":"CN"}}}
 {"cidr":"218.241.96.0/20","record":{"country":{"iso_code":"CN"}}}
-{"cidr":"218.241.113.0/24","record":{"country":{"iso_code":"CN"}}}
-{"cidr":"218.241.114.0/23","record":{"country":{"iso_code":"CN"}}}
+{"cidr":"218.241.112.0/22","record":{"country":{"iso_code":"CN"}}}
 {"cidr":"218.241.116.0/23","record":{"country":{"iso_code":"CN"}}}
 {"cidr":"218.241.118.0/24","record":{"country":{"iso_code":"CN"}}}
 {"cidr":"218.241.121.0/24","record":{"country":{"iso_code":"CN"}}}
