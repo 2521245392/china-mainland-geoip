@@ -28,16 +28,16 @@
     "operator": {
       "repository": "https://github.com/gaoyifan/china-operator-ip.git",
       "requested_ref": "ip-lists",
-      "commit": "87fb8b85bb27321c4c62112e54431a4805ee4b5b",
-      "commit_time": "2026-12-15T22:14:52Z",
+      "commit": "99a2ece81d5ffc0178cdb9266a87fd4f04d920f7",
+      "commit_time": "2026-12-16T13:50:26Z",
       "files": {
         "china.txt": {
-          "sha256": "b945d4d37e6b9ae2e92ad18bbf2c60c941deb02cd79ea50ef0a6323f72839db3",
-          "bytes": 64473
+          "sha256": "40ccbd1793cdbaeabb6ba484f22cdcef4f091b15b006da9f4b6c9a4bd994c085",
+          "bytes": 64314
         },
         "china6.txt": {
-          "sha256": "1438833567d8ce4958bd3e53113f227692b76df61d2e08f2c120ce96840becd8",
-          "bytes": 22840
+          "sha256": "69e8ca7ae5e51621b801bd8984bd241ffcdbfa0212c53c2500a57a64d1e3fc03",
+          "bytes": 22877
         },
         "chinanet.txt": {
           "sha256": "de6a26f46264437a2c2dc8ccf465c42a5bbe223bb875cf88908135b3803af8a5",
@@ -48,20 +48,20 @@
           "bytes": 7863
         },
         "cmcc.txt": {
-          "sha256": "4b781fddd7c41c1f3e494eb7ff4334a9188eb7d5f7d758463b4520d8dda093f5",
-          "bytes": 15550
+          "sha256": "3b762220795846c725fa9a78c7aa4c6741e53ccd888940c3ca7877c58e1e72bc",
+          "bytes": 15502
         },
         "cmcc6.txt": {
-          "sha256": "23fe2b2ed8ae88481d4627bec44112f272593ae73266d4f6f1fba327a7b47256",
-          "bytes": 2848
+          "sha256": "b62606146f59c70d14f94deb845c470edbd21c7870d2911a0c25fa4305a45c2b",
+          "bytes": 2865
         },
         "unicom.txt": {
-          "sha256": "479cb7c3ef770f87bfb4a3895cc92a7f992b5f935404170f2edb6f1a79ae8695",
-          "bytes": 28847
+          "sha256": "a8c43877fd460e0f4baad602e1131e98593a322acace192cb558aaf422122a40",
+          "bytes": 28734
         },
         "unicom6.txt": {
-          "sha256": "3a88bb365c3a60ae2a64cdf0079408b4e4da30cabbac8952cb3210b5662133dd",
-          "bytes": 12908
+          "sha256": "a2f5c0af6018e4095b5854e439c8c9e408e612ef869604d6c12f4818eafb1b80",
+          "bytes": 12928
         }
       }
     }
