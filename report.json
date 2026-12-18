@@ -1,9 +1,9 @@
 {
   "formula": "(ip2region ISO=CN intersect china-operator-ip china) minus ip2region CN Hong Kong/Macao/Taiwan provinces; union unchanged original PRIVATE records",
-  "created_at_utc": "2026-12-17T16:51:17.520009+00:00",
+  "created_at_utc": "2026-12-18T16:28:32.839834+00:00",
   "source_commits": {
     "ip2region": "cbedc5162f6f6731ce94ce9b11af3205f5ccbe0d",
-    "operator": "7d63891590b4c2547c00cdaacc9870c8f2f42599"
+    "operator": "cb6031980f38fc022c47711a9a02b4020e1e52e7"
   },
   "sources": {
     "mode": "latest",
@@ -35,40 +35,40 @@
       "operator": {
         "repository": "https://github.com/gaoyifan/china-operator-ip.git",
         "requested_ref": "ip-lists",
-        "commit": "7d63891590b4c2547c00cdaacc9870c8f2f42599",
-        "commit_time": "2026-12-17T08:59:37Z",
+        "commit": "cb6031980f38fc022c47711a9a02b4020e1e52e7",
+        "commit_time": "2026-12-18T08:56:02Z",
         "files": {
           "china.txt": {
-            "sha256": "9449e1f99e56229aa331c85d606019d8d83f93217ef92289a261e92a552949a4",
-            "bytes": 64274
+            "sha256": "62a6e2557a2d5f5dd62324ea4a391fdd20cf3574f2f418e9b6fd4685f23bad2c",
+            "bytes": 63855
           },
           "china6.txt": {
-            "sha256": "a9d37cd23cdb0f7079e42ba9eb2a5cc1c53f24065aae991a67d2cc055009ed74",
-            "bytes": 22860
+            "sha256": "c5dea08553f74bcc1d515310d62940b9d53a930a0dc2f8347c9d5e6bc0b15ddf",
+            "bytes": 23673
           },
           "chinanet.txt": {
-            "sha256": "85aea0da323d155dfdbc855d2e2b144bc241bd6416c12b671aabe2d91cab5aee",
-            "bytes": 40458
+            "sha256": "9e93d111904a775ca775f8e8203a8eca2dc80844c599a2965f319e0e71c42ce3",
+            "bytes": 40300
           },
           "chinanet6.txt": {
-            "sha256": "865ca73d1f48d4d22700d4baf8f328bc15968b18b63118c8727e9a6ac74c37c4",
-            "bytes": 7863
+            "sha256": "97bf78a9e5f7e43cad8b9fd31d8f4adc23b8d56e22c7995f32bca7ed5c40c7f7",
+            "bytes": 7844
           },
           "cmcc.txt": {
-            "sha256": "20eafe37e6292a1ec72b9f8f395454948fde6eda1244d77127cbfb125ec53002",
-            "bytes": 15550
+            "sha256": "049a7846b3f1bd8e28b4eee2ea628d4d7ec2bd6422d679dc4603189e0b678676",
+            "bytes": 15519
           },
           "cmcc6.txt": {
-            "sha256": "dd97d48335cc5879fe1571614f424b121cfca348ed33a092e3ebdee567daf4ff",
-            "bytes": 2849
+            "sha256": "b62606146f59c70d14f94deb845c470edbd21c7870d2911a0c25fa4305a45c2b",
+            "bytes": 2865
           },
           "unicom.txt": {
-            "sha256": "48dffed75a64c250c6b89ab0cc92483cea58dfe208fb99af03c67780b40ac52d",
-            "bytes": 28396
+            "sha256": "693f5b60ad428157f9cccd692bc69debafeff407c31c8416c9b4a975c6eddbaf",
+            "bytes": 28717
           },
           "unicom6.txt": {
-            "sha256": "a2f5c0af6018e4095b5854e439c8c9e408e612ef869604d6c12f4818eafb1b80",
-            "bytes": 12928
+            "sha256": "626afc67cba9a538457107a7ee8a6efd819cc95684ac96484d502b61c3861998",
+            "bytes": 12929
           }
         }
       }
@@ -76,25 +76,25 @@
   },
   "versions": {
     "4": {
-      "CN_cidrs": 4584,
-      "CN_addresses": "283430595",
+      "CN_cidrs": 4565,
+      "CN_addresses": "283435973",
       "PRIVATE_original_networks": 14,
       "PRIVATE_addresses": "592708864",
-      "excluded_HK_MO_TW_addresses": "1454714",
-      "input_union_addresses": "284885309"
+      "excluded_HK_MO_TW_addresses": "1454970",
+      "input_union_addresses": "284890943"
     },
     "6": {
-      "CN_cidrs": 1212,
-      "CN_addresses": "2028568186361391232146588722790400",
+      "CN_cidrs": 1266,
+      "CN_addresses": "2027934670546286938790909095968768",
       "PRIVATE_original_networks": 3,
       "PRIVATE_addresses": "4319990986300976586937372945911119872",
       "excluded_HK_MO_TW_addresses": "49565958604199796162953216",
-      "input_union_addresses": "2028568235927349836346384885743616",
-      "CN_64_equivalent": "109968901734400"
+      "input_union_addresses": "2027934720112245542990705258921984",
+      "CN_64_equivalent": "109934558773248"
     }
   },
-  "total_networks": 5813,
-  "CN_networks": 5796,
+  "total_networks": 5848,
+  "CN_networks": 5831,
   "PRIVATE_networks": 17,
   "metadata": {
     "original": {
@@ -120,7 +120,7 @@
       "BinaryFormatMinorVersion": 0,
       "BuildEpoch": 1794465850,
       "IPVersion": 6,
-      "NodeCount": 21281,
+      "NodeCount": 21309,
       "RecordSize": 28
     },
     "all_fields_except_structural_NodeCount_preserved": true
@@ -168,8 +168,8 @@
     "samples": "PASS"
   },
   "mmdb": {
-    "bytes": 149249,
-    "sha256": "9f5644412985ab5c277334ff5b974706b588703a387b52a2bb468c64608902ea"
+    "bytes": 149445,
+    "sha256": "0ed7c925dfb8ddf206cddf7b6531f27ee33cae17a201403140dae7ba21c9f5f8"
   },
   "limitations": "Data-policy membership is not verified physical geography. Operator china includes a registration fallback. Cities/ISPs are source labels, not live measurement.",
   "independent_validation": {
@@ -179,6 +179,6 @@
     "PRIVATE_and_schema": "PASS",
     "semantic_metadata": "PASS",
     "samples": "PASS",
-    "total_lookups": 17600
+    "total_lookups": 17711
   }
 }
