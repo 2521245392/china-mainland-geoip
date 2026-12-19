@@ -28,39 +28,39 @@
     "operator": {
       "repository": "https://github.com/gaoyifan/china-operator-ip.git",
       "requested_ref": "ip-lists",
-      "commit": "cb6031980f38fc022c47711a9a02b4020e1e52e7",
-      "commit_time": "2026-12-18T08:56:02Z",
+      "commit": "4bdb76ea7e05d7c76de7c80db148ba349c545169",
+      "commit_time": "2026-12-19T08:43:07Z",
       "files": {
         "china.txt": {
-          "sha256": "62a6e2557a2d5f5dd62324ea4a391fdd20cf3574f2f418e9b6fd4685f23bad2c",
-          "bytes": 63855
+          "sha256": "33ce1174de79e388e31c450e999a17f185188ec0ac2a9b9cffe17e2ee47fe61f",
+          "bytes": 63905
         },
         "china6.txt": {
-          "sha256": "c5dea08553f74bcc1d515310d62940b9d53a930a0dc2f8347c9d5e6bc0b15ddf",
-          "bytes": 23673
+          "sha256": "d371ed09346cd9eb798f87bd2b7518ad50bcd85f87b77f012868d2d5a593a2d5",
+          "bytes": 23418
         },
         "chinanet.txt": {
-          "sha256": "9e93d111904a775ca775f8e8203a8eca2dc80844c599a2965f319e0e71c42ce3",
-          "bytes": 40300
+          "sha256": "f66b3bd23ea9a559d62af3c76486d0a6f659c6a8c273dfa228519add7a92beec",
+          "bytes": 40317
         },
         "chinanet6.txt": {
           "sha256": "97bf78a9e5f7e43cad8b9fd31d8f4adc23b8d56e22c7995f32bca7ed5c40c7f7",
           "bytes": 7844
         },
         "cmcc.txt": {
-          "sha256": "049a7846b3f1bd8e28b4eee2ea628d4d7ec2bd6422d679dc4603189e0b678676",
-          "bytes": 15519
+          "sha256": "a418e242760db41d9ee6837dd1b7764153885e80ed14854c456116bf32a84fef",
+          "bytes": 15553
         },
         "cmcc6.txt": {
           "sha256": "b62606146f59c70d14f94deb845c470edbd21c7870d2911a0c25fa4305a45c2b",
           "bytes": 2865
         },
         "unicom.txt": {
-          "sha256": "693f5b60ad428157f9cccd692bc69debafeff407c31c8416c9b4a975c6eddbaf",
-          "bytes": 28717
+          "sha256": "5c1770cda213fc4ab30003ef7dc00f177cf2621031f427661cc2cb4f4fdc1235",
+          "bytes": 28733
         },
         "unicom6.txt": {
-          "sha256": "626afc67cba9a538457107a7ee8a6efd819cc95684ac96484d502b61c3861998",
+          "sha256": "134579ae39e58b17a83077c03b4e2da34bc69b505e69143e578ec594426e4b58",
           "bytes": 12929
         }
       }
