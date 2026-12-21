@@ -29,7 +29,7 @@
 219.158.58.64,IPv4:CN:北京:unicom,CN,CN,PASS,中国|北京市|北京市|联通|CN,unicom
 219.158.113.239,IPv4:CN:北京:unicom,CN,CN,PASS,中国|北京市|北京市|联通|CN,unicom
 219.158.20.196,IPv4:CN:北京:unicom,CN,CN,PASS,中国|北京市|北京市|联通|CN,unicom
-203.156.255.234,IPv4:CN:上海:chinanet,CN,CN,PASS,中国|上海市|上海市|电信|CN,chinanet
+202.97.48.159,IPv4:CN:上海:chinanet,CN,CN,PASS,中国|上海市|上海市|电信|CN,chinanet
 202.97.34.220,IPv4:CN:上海:chinanet,CN,CN,PASS,中国|上海市|上海市|电信|CN,chinanet
 202.97.48.252,IPv4:CN:上海:chinanet,CN,CN,PASS,中国|上海市|上海市|电信|CN,chinanet
 218.30.6.245,IPv4:CN:上海:chinanet,CN,CN,PASS,中国|上海市|上海市|电信|CN,chinanet
@@ -184,10 +184,10 @@
 203.205.255.4,IPv4:NONE:HK:,NONE,NONE,PASS,中国|香港特别行政区|0|腾讯|CN,
 103.38.30.197,IPv4:NONE:HK:,NONE,NONE,PASS,中国|香港特别行政区|0|0|CN,
 194.105.59.248,IPv4:NONE:HK:,NONE,NONE,PASS,中国|香港特别行政区|0|0|CN,
-180.87.90.190,IPv4:NONE:HK:,NONE,NONE,PASS,中国|香港特别行政区|0|塔塔通信|CN,
+202.182.247.217,IPv4:NONE:HK:,NONE,NONE,PASS,中国|香港特别行政区|0|0|CN,
 62.44.36.182,IPv4:NONE:HK:,NONE,NONE,PASS,中国|香港特别行政区|0|0|CN,
 103.39.146.222,IPv4:NONE:HK:,NONE,NONE,PASS,中国|香港特别行政区|0|0|CN,
-203.191.22.248,IPv4:NONE:HK:,NONE,NONE,PASS,中国|香港特别行政区|0|0|CN,
+203.191.16.254,IPv4:NONE:HK:,NONE,NONE,PASS,中国|香港特别行政区|0|0|CN,
 103.38.31.132,IPv4:NONE:HK:,NONE,NONE,PASS,中国|香港特别行政区|0|0|CN,
 42.247.5.203,IPv4:NONE:MO:,NONE,NONE,PASS,中国|澳门特别行政区|0|中国教育网|CN,
 115.169.10.106,IPv4:NONE:MO:,NONE,NONE,PASS,中国|澳门特别行政区|0|电信|CN,
@@ -206,9 +206,9 @@
 159.100.205.41,IPv4:NONE:TW:,NONE,NONE,PASS,中国|台湾省|台北市|0|CN,
 139.223.253.202,IPv4:NONE:TW:,NONE,NONE,PASS,中国|台湾省|新北市|0|CN,
 175.182.225.122,IPv4:NONE:TW:,NONE,NONE,PASS,中国|台湾省|台南市|数联信息技术|CN,
-106.1.101.64,IPv4:NONE:TW:,NONE,NONE,PASS,中国|台湾省|新竹市|凯擘|CN,
+203.105.237.64,IPv4:NONE:TW:,NONE,NONE,PASS,中国|台湾省|台北市|0|CN,
 120.108.202.153,IPv4:NONE:TW:,NONE,NONE,PASS,中国|台湾省|台中市|0|CN,
-210.66.15.44,IPv4:NONE:TW:,NONE,NONE,PASS,中国|台湾省|0|数联信息技术|CN,
+210.66.19.75,IPv4:NONE:TW:,NONE,NONE,PASS,中国|台湾省|台南市|数联信息技术|CN,
 66.134.103.231,IPv4:NONE:US:,NONE,NONE,PASS,United States|Virginia|Ashburn|0|US,
 209.192.71.96,IPv4:NONE:US:,NONE,NONE,PASS,United States|Alabama|Montgomery|Windstream Communications LLC|US,
 208.93.184.161,IPv4:NONE:US:,NONE,NONE,PASS,United States|Ohio|Wellington|0|US,
