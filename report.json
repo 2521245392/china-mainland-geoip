@@ -1,9 +1,9 @@
 {
   "formula": "(ip2region ISO=CN intersect china-operator-ip china) minus ip2region CN Hong Kong/Macao/Taiwan provinces; union unchanged original PRIVATE records",
-  "created_at_utc": "2026-12-21T19:55:13.454636+00:00",
+  "created_at_utc": "2026-12-22T17:39:25.244588+00:00",
   "source_commits": {
-    "ip2region": "cbedc5162f6f6731ce94ce9b11af3205f5ccbe0d",
-    "operator": "7fe5b056f121dace8306c79ad22a383db0b01616"
+    "ip2region": "560b446aa645656f6838bcf022ab84213cc43cc4",
+    "operator": "34328ff58b5867c5c1aa862a46eb9da7e79d6a3f"
   },
   "sources": {
     "mode": "latest",
@@ -11,20 +11,20 @@
       "ip2region": {
         "repository": "https://github.com/lionsoul2014/ip2region.git",
         "requested_ref": "master",
-        "commit": "cbedc5162f6f6731ce94ce9b11af3205f5ccbe0d",
-        "commit_time": "2026-12-17T17:40:36+08:00",
+        "commit": "560b446aa645656f6838bcf022ab84213cc43cc4",
+        "commit_time": "2026-12-22T22:48:29+08:00",
         "files": {
           "data/ipv4_source.txt": {
-            "sha256": "834fcc313cee635c703fafb24c696fc264e11250aabd38426a454583b5b443e4",
-            "bytes": 36687699
+            "sha256": "df63b386666953f91e4564693cb005b07ad82227bb29c2877753f2075081e63a",
+            "bytes": 36691313
           },
           "data/ipv6_source.txt": {
             "sha256": "50148eba535b7d20a497c2cb84eba794257cdbad0351e9b744c13a5a2136bef3",
             "bytes": 76905878
           },
           "data/ip2region_v4.xdb": {
-            "sha256": "b2a4513fb7f0a2fb4c7e17f47cb6628f5c7bf9a701678ebd49d09636ec861996",
-            "bytes": 11123930
+            "sha256": "6521281ff8f6a9c03559cf8b140fc7d7e884e1d56fb439cc3e32dc533c8aea4e",
+            "bytes": 11124956
           },
           "data/ip2region_v6.xdb": {
             "sha256": "ff19d609aed160428dc1070af2a9bcd1ddefbb2e74704086f6da701e4ef586f4",
@@ -35,20 +35,20 @@
       "operator": {
         "repository": "https://github.com/gaoyifan/china-operator-ip.git",
         "requested_ref": "ip-lists",
-        "commit": "7fe5b056f121dace8306c79ad22a383db0b01616",
-        "commit_time": "2026-12-21T09:51:44Z",
+        "commit": "34328ff58b5867c5c1aa862a46eb9da7e79d6a3f",
+        "commit_time": "2026-12-22T09:39:03Z",
         "files": {
           "china.txt": {
-            "sha256": "33ce1174de79e388e31c450e999a17f185188ec0ac2a9b9cffe17e2ee47fe61f",
-            "bytes": 63905
+            "sha256": "93dab12d5f8c1534012e11943b9cec703c0c5a00a3a9e6828b8673308156b4ca",
+            "bytes": 63937
           },
           "china6.txt": {
-            "sha256": "3e3c57391cf8e64109798071ef434ac633905ffb0dca1954a6366a59591c79d1",
+            "sha256": "1cbe31211238a0a8e906140f8dfb5c0d241d47f0a54b082e3b3977ffae7be416",
             "bytes": 23133
           },
           "chinanet.txt": {
-            "sha256": "d4b919b19961945e109b4cbcb5832521238d84a9bbc5c1699e1e97aeef52214e",
-            "bytes": 40303
+            "sha256": "0d9c3b30069162686a06f9bf2043f88a0d144908f6009949c27e06eb299d3c4e",
+            "bytes": 40318
           },
           "chinanet6.txt": {
             "sha256": "97bf78a9e5f7e43cad8b9fd31d8f4adc23b8d56e22c7995f32bca7ed5c40c7f7",
@@ -63,12 +63,12 @@
             "bytes": 2865
           },
           "unicom.txt": {
-            "sha256": "7ed802ef3d907c7141839de73ff224d343bc50ef2456db60fc426853741e3a57",
-            "bytes": 28716
+            "sha256": "bcd1e7ca0f743f340b465680a15f2980510d56eb4e5ad934786401fe9b264f32",
+            "bytes": 28765
           },
           "unicom6.txt": {
-            "sha256": "134579ae39e58b17a83077c03b4e2da34bc69b505e69143e578ec594426e4b58",
-            "bytes": 12929
+            "sha256": "264d616e51aff60ae9602b02ce2ff49091d49ba994b19703a3803da0a3279885",
+            "bytes": 12948
           }
         }
       }
@@ -76,12 +76,12 @@
   },
   "versions": {
     "4": {
-      "CN_cidrs": 4566,
-      "CN_addresses": "283436485",
+      "CN_cidrs": 4568,
+      "CN_addresses": "283437509",
       "PRIVATE_original_networks": 14,
       "PRIVATE_addresses": "592708864",
       "excluded_HK_MO_TW_addresses": "1454714",
-      "input_union_addresses": "284891199"
+      "input_union_addresses": "284892223"
     },
     "6": {
       "CN_cidrs": 1230,
@@ -93,8 +93,8 @@
       "CN_64_equivalent": "109960328642560"
     }
   },
-  "total_networks": 5813,
-  "CN_networks": 5796,
+  "total_networks": 5815,
+  "CN_networks": 5798,
   "PRIVATE_networks": 17,
   "metadata": {
     "original": {
@@ -120,7 +120,7 @@
       "BinaryFormatMinorVersion": 0,
       "BuildEpoch": 1794465850,
       "IPVersion": 6,
-      "NodeCount": 21271,
+      "NodeCount": 21274,
       "RecordSize": 28
     },
     "all_fields_except_structural_NodeCount_preserved": true
@@ -168,8 +168,8 @@
     "samples": "PASS"
   },
   "mmdb": {
-    "bytes": 149179,
-    "sha256": "85a84c62fa4e0e33efa7fa8524286df5866ee710086860ef0754331066056c51"
+    "bytes": 149200,
+    "sha256": "39edd917277860f05144ae0da56d5910c236b147019fa11064ad123a10f68700"
   },
   "limitations": "Data-policy membership is not verified physical geography. Operator china includes a registration fallback. Cities/ISPs are source labels, not live measurement.",
   "independent_validation": {
@@ -179,6 +179,6 @@
     "PRIVATE_and_schema": "PASS",
     "semantic_metadata": "PASS",
     "samples": "PASS",
-    "total_lookups": 17606
+    "total_lookups": 17612
   }
 }
