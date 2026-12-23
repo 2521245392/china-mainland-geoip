@@ -4,8 +4,8 @@
     "ip2region": {
       "repository": "https://github.com/lionsoul2014/ip2region.git",
       "requested_ref": "master",
-      "commit": "560b446aa645656f6838bcf022ab84213cc43cc4",
-      "commit_time": "2026-12-22T22:48:29+08:00",
+      "commit": "6a53f6acfca7c3a5bdaa953cd1745fc7dc6b920f",
+      "commit_time": "2026-12-23T13:43:02+08:00",
       "files": {
         "data/ipv4_source.txt": {
           "sha256": "df63b386666953f91e4564693cb005b07ad82227bb29c2877753f2075081e63a",
@@ -28,36 +28,36 @@
     "operator": {
       "repository": "https://github.com/gaoyifan/china-operator-ip.git",
       "requested_ref": "ip-lists",
-      "commit": "34328ff58b5867c5c1aa862a46eb9da7e79d6a3f",
-      "commit_time": "2026-12-22T09:39:03Z",
+      "commit": "02f4613595b79d5e6e4954d8d6b19bb90f1120e0",
+      "commit_time": "2026-12-23T09:13:09Z",
       "files": {
         "china.txt": {
-          "sha256": "93dab12d5f8c1534012e11943b9cec703c0c5a00a3a9e6828b8673308156b4ca",
-          "bytes": 63937
+          "sha256": "7d68ed2a4603c27bd58625d3cdfbc3a56a09f295094b92cffd3254fafc422b5a",
+          "bytes": 63938
         },
         "china6.txt": {
-          "sha256": "1cbe31211238a0a8e906140f8dfb5c0d241d47f0a54b082e3b3977ffae7be416",
-          "bytes": 23133
+          "sha256": "23d956731bb25ff5c4f9655d6fba0251fbee392390a1dd4339780c93836b9808",
+          "bytes": 22878
         },
         "chinanet.txt": {
-          "sha256": "0d9c3b30069162686a06f9bf2043f88a0d144908f6009949c27e06eb299d3c4e",
-          "bytes": 40318
+          "sha256": "ac85f7c549a858baff48073dea6b21fdfc079ca3dd5ac82240387882c541a0cb",
+          "bytes": 40342
         },
         "chinanet6.txt": {
           "sha256": "97bf78a9e5f7e43cad8b9fd31d8f4adc23b8d56e22c7995f32bca7ed5c40c7f7",
           "bytes": 7844
         },
         "cmcc.txt": {
-          "sha256": "a418e242760db41d9ee6837dd1b7764153885e80ed14854c456116bf32a84fef",
-          "bytes": 15553
+          "sha256": "1aff8e35739983f377981baeb444f4bde66cd845b343e1f88c71af70f87e4cc9",
+          "bytes": 16196
         },
         "cmcc6.txt": {
           "sha256": "b62606146f59c70d14f94deb845c470edbd21c7870d2911a0c25fa4305a45c2b",
           "bytes": 2865
         },
         "unicom.txt": {
-          "sha256": "bcd1e7ca0f743f340b465680a15f2980510d56eb4e5ad934786401fe9b264f32",
-          "bytes": 28765
+          "sha256": "1d149ca5fde1c5fdb86ae796ca668556ce64b3581673f7c568b39ec44050cb72",
+          "bytes": 28971
         },
         "unicom6.txt": {
           "sha256": "264d616e51aff60ae9602b02ce2ff49091d49ba994b19703a3803da0a3279885",
