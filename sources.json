@@ -28,28 +28,28 @@
     "operator": {
       "repository": "https://github.com/gaoyifan/china-operator-ip.git",
       "requested_ref": "ip-lists",
-      "commit": "2814c7da0f6f0a4a9e0c391c50e901dc4dbae6a4",
-      "commit_time": "2026-12-24T09:29:22Z",
+      "commit": "47dc9c6d76780205b0d7d15523dbe87527b78cc1",
+      "commit_time": "2026-12-25T09:35:07Z",
       "files": {
         "china.txt": {
-          "sha256": "b5c30fc98c4bd5eb582da59d9f84f3929d0cf792671aa6945d6d7266c2ee0c77",
-          "bytes": 63906
+          "sha256": "bc3105d448e57f134d628847bb9a6d4a432a008563ac24cad5741473a86aba4e",
+          "bytes": 63854
         },
         "china6.txt": {
-          "sha256": "bb26e85dae58b5e02080946e422cde183058a0b2c0e86a063a7f2535630a9e9f",
-          "bytes": 26519
+          "sha256": "cb787f39c295d1438e640431ee9ff03d84cf3ea085d2649a9a3c94edf18488be",
+          "bytes": 28349
         },
         "chinanet.txt": {
-          "sha256": "cc4db252397fcbe94066641227f68b34ce473d3076737f285de5867b25e76fae",
-          "bytes": 40327
+          "sha256": "4de758f46815d011c0ce3f9bd6f8108487f1b36caf933acb430ba1ac52010082",
+          "bytes": 40407
         },
         "chinanet6.txt": {
           "sha256": "97bf78a9e5f7e43cad8b9fd31d8f4adc23b8d56e22c7995f32bca7ed5c40c7f7",
           "bytes": 7844
         },
         "cmcc.txt": {
-          "sha256": "b11735a53403e89f910d0cf6f04c1ecb5a3c4b6111f16832d7d87b2fcacca66d",
-          "bytes": 16212
+          "sha256": "35f9769daf9cd6065892ae8c9a3a5914259bc8ba9df75e453e8d9f150834bf03",
+          "bytes": 16441
         },
         "cmcc6.txt": {
           "sha256": "b62606146f59c70d14f94deb845c470edbd21c7870d2911a0c25fa4305a45c2b",
@@ -60,8 +60,8 @@
           "bytes": 28955
         },
         "unicom6.txt": {
-          "sha256": "264d616e51aff60ae9602b02ce2ff49091d49ba994b19703a3803da0a3279885",
-          "bytes": 12948
+          "sha256": "286c5c5f136c5549b6b51ed9f146c7a170805aadd046ad979901e31763c46cc6",
+          "bytes": 12933
         }
       }
     }
