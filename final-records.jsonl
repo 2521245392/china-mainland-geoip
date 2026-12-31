@@ -1469,7 +1469,7 @@
 {"cidr": "110.176.0.0/12", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "110.199.0.0/16", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "110.203.0.0/23", "record": {"country": {"iso_code": "CN"}}}
-{"cidr": "110.211.0.0/23", "record": {"country": {"iso_code": "CN"}}}
+{"cidr": "110.211.0.0/22", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "110.218.0.0/15", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "110.228.0.0/14", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "110.236.0.0/15", "record": {"country": {"iso_code": "CN"}}}
@@ -4655,7 +4655,6 @@
 {"cidr": "2400:fe00::/32", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "2401:800::/32", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "2401:1160::/32", "record": {"country": {"iso_code": "CN"}}}
-{"cidr": "2401:1200::/48", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "2401:1320::/32", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "2401:18ef:1000::/44", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "2401:1d40::/32", "record": {"country": {"iso_code": "CN"}}}
@@ -5700,7 +5699,15 @@
 {"cidr": "240a:a040::/26", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "240a:a080::/25", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "240a:a100::/24", "record": {"country": {"iso_code": "CN"}}}
-{"cidr": "240a:a200::/23", "record": {"country": {"iso_code": "CN"}}}
+{"cidr": "240a:a200::/24", "record": {"country": {"iso_code": "CN"}}}
+{"cidr": "240a:a300::/26", "record": {"country": {"iso_code": "CN"}}}
+{"cidr": "240a:a340::/31", "record": {"country": {"iso_code": "CN"}}}
+{"cidr": "240a:a342::/32", "record": {"country": {"iso_code": "CN"}}}
+{"cidr": "240a:a344::/30", "record": {"country": {"iso_code": "CN"}}}
+{"cidr": "240a:a348::/29", "record": {"country": {"iso_code": "CN"}}}
+{"cidr": "240a:a350::/28", "record": {"country": {"iso_code": "CN"}}}
+{"cidr": "240a:a360::/27", "record": {"country": {"iso_code": "CN"}}}
+{"cidr": "240a:a380::/25", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "240a:a400::/22", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "240a:a800::/31", "record": {"country": {"iso_code": "CN"}}}
 {"cidr": "240a:a804::/31", "record": {"country": {"iso_code": "CN"}}}
