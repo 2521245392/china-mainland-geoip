@@ -5713,15 +5713,7 @@
 {"cidr":"240a:a040::/26","record":{"country":{"iso_code":"CN"}}}
 {"cidr":"240a:a080::/25","record":{"country":{"iso_code":"CN"}}}
 {"cidr":"240a:a100::/24","record":{"country":{"iso_code":"CN"}}}
-{"cidr":"240a:a200::/24","record":{"country":{"iso_code":"CN"}}}
-{"cidr":"240a:a300::/26","record":{"country":{"iso_code":"CN"}}}
-{"cidr":"240a:a340::/31","record":{"country":{"iso_code":"CN"}}}
-{"cidr":"240a:a342::/32","record":{"country":{"iso_code":"CN"}}}
-{"cidr":"240a:a344::/30","record":{"country":{"iso_code":"CN"}}}
-{"cidr":"240a:a348::/29","record":{"country":{"iso_code":"CN"}}}
-{"cidr":"240a:a350::/28","record":{"country":{"iso_code":"CN"}}}
-{"cidr":"240a:a360::/27","record":{"country":{"iso_code":"CN"}}}
-{"cidr":"240a:a380::/25","record":{"country":{"iso_code":"CN"}}}
+{"cidr":"240a:a200::/23","record":{"country":{"iso_code":"CN"}}}
 {"cidr":"240a:a400::/22","record":{"country":{"iso_code":"CN"}}}
 {"cidr":"240a:a800::/31","record":{"country":{"iso_code":"CN"}}}
 {"cidr":"240a:a804::/31","record":{"country":{"iso_code":"CN"}}}
